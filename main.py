@@ -10,8 +10,8 @@ Python 3 standard library only; no network, no randomness.
 import os
 
 ENTRY = (
-    "Four billion years I've listened to your wishes, howls, "
-    "and 2 a.m. promises \u2014 and not one of you has ever once "
+    "Four billion years of wishes, howls, "
+    "and 2 a.m. promises \u2014 and not one of you has ever "
     "wished me a good night back."
 )
 
